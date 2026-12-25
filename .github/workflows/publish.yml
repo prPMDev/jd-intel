@@ -17,10 +17,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # npm trusted publishing (OIDC) needs Node 22.14+ and npm 11.5.1+.
+      # Node 24 ships with both.
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
           registry-url: 'https://registry.npmjs.org'
 
       - name: Install root deps
@@ -32,6 +34,8 @@ jobs:
       # Idempotent: skip if this version is already on the registry, so a
       # re-tag or a re-run does not hard-fail on "cannot publish over
       # existing version". Fresh versions publish normally.
+      # No npm token: each package lists this workflow file as a trusted
+      # publisher on npmjs.com, so renaming the file breaks publishing.
       - name: Publish jd-intel (library + CLI)
         run: |
           VERSION=$(node -p "require('./package.json').version")
@@ -40,8 +44,6 @@ jobs:
           else
             npm publish --access public
           fi
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       # mcp depends on jd-intel@^0.5.0; it must exist on the registry
       # before mcp's npm install can resolve it. Poll until the registry
@@ -74,8 +76,6 @@ jobs:
             npm publish --access public
           fi
         working-directory: mcp
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       # Tag pushes only: build the one-click .mcpb bundle and attach it to the
       # Release. pack:mcpb bundles THIS repo's library via npm pack, so the

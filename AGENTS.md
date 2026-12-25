@@ -239,7 +239,7 @@ A scheduled cloud agent expands the registry weekly, staging everything as a PR 
 5. **Verify** — run tests, smoke-test the MCP via stdin if MCP work, voice-review user-facing text. CI repeats the suite on every PR across Node 18/20/22, plus a registry JSON gate and a `docs/registry` sync check
 6. **Commit** with a descriptive message, push, mention in issue if applicable
 
-For npm publish flow: token in `.npmrc`, `npm publish` from root for jd-intel, from `mcp/` for jd-intel-mcp. See the publishing log in `notes/building-mcp.md` for the full process documented.
+For npm publish flow: push a `v*` tag and `publish.yml` publishes both packages through npm trusted publishing, with no npm token. Each package names `publish.yml` as its trusted publisher in its settings on npmjs.com, so update both there if the file is renamed. See the publishing log in `notes/building-mcp.md` for how the process evolved.
 
 ---
 
