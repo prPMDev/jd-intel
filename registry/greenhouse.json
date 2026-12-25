@@ -276,5 +276,10 @@
   {"slug": "onetrust",                           "name": "OneTrust",                          "sector": "security"},
   {"slug": "bigid",                              "name": "BigID",                             "sector": "security"},
   {"slug": "solarisbank",                        "name": "Solaris",                           "sector": "fintech (banking)"},
-  {"slug": "purestorage",                        "name": "Everpure",                          "sector": "hardware / storage"}
+  {"slug": "purestorage",                        "name": "Everpure",                          "sector": "hardware / storage"},
+  {"slug": "adaptivebiotechnologies",            "name": "Adaptive Biotechnologies",          "sector": "biotech"},
+  {"slug": "talkspace",                          "name": "Talkspace",                         "sector": "mental health"},
+  {"slug": "bombas",                             "name": "Bombas",                            "sector": "consumer brands"},
+  {"slug": "sweetgreen",                         "name": "Sweetgreen",                        "sector": "restaurant tech"},
+  {"slug": "oura",                               "name": "Oura",                              "sector": "wearables"}
 ]

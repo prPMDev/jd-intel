@@ -87,5 +87,7 @@
   {"slug": "optionmetrics",     "name": "OptionMetrics",               "sector": "financial data"},
   {"slug": "verygoodsecurity",  "name": "Very Good Security",          "sector": "security"},
   {"slug": "allegiantair",      "name": "Allegiant",                   "sector": "airline"},
-  {"slug": "nium",              "name": "Nium",                        "sector": "fintech / payments"}
+  {"slug": "nium",              "name": "Nium",                        "sector": "fintech / payments"},
+  {"slug": "everlywell",        "name": "Everlywell",                  "sector": "consumer health"},
+  {"slug": "nomihealth",        "name": "Nomi Health",                 "sector": "healthcare"}
 ]

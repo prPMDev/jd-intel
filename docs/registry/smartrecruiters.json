@@ -75,5 +75,9 @@
   {"slug": "EurochangeLTD",                   "name": "eurochange",                           "sector": "financial services"},
   {"slug": "EnterpriseSolutionInc",           "name": "Enterprise Solution Inc",              "sector": "tech staffing"},
   {"slug": "ecovadis",                        "name": "EcoVadis",                             "sector": "sustainability"},
-  {"slug": "NetApp2",                         "name": "NetApp",                               "sector": "hardware / storage"}
+  {"slug": "NetApp2",                         "name": "NetApp",                               "sector": "hardware / storage"},
+  {"slug": "DeliveryHero",                    "name": "Delivery Hero",                        "sector": "logistics / delivery"},
+  {"slug": "Experian",                        "name": "Experian",                             "sector": "credit data"},
+  {"slug": "NielsenIQ",                       "name": "NielsenIQ",                            "sector": "data"},
+  {"slug": "Equinox",                         "name": "Equinox",                              "sector": "fitness"}
 ]
