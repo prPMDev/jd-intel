@@ -87,5 +87,12 @@
   {"slug": "optionmetrics",     "name": "OptionMetrics",               "sector": "financial data"},
   {"slug": "verygoodsecurity",  "name": "Very Good Security",          "sector": "security"},
   {"slug": "allegiantair",      "name": "Allegiant",                   "sector": "airline"},
-  {"slug": "nium",              "name": "Nium",                        "sector": "fintech / payments"}
+  {"slug": "nium",              "name": "Nium",                        "sector": "fintech / payments"},
+  {"slug": "drivetrain",        "name": "Drivetrain",                  "sector": "fintech"},
+  {"slug": "fampay",            "name": "Fam",                         "sector": "fintech"},
+  {"slug": "verkor",            "name": "Verkor",                      "sector": "energy tech"},
+  {"slug": "odin-dynamics",     "name": "Odin Dynamics",               "sector": "energy tech"},
+  {"slug": "espace",            "name": "E-Space",                     "sector": "aerospace"},
+  {"slug": "protective",        "name": "Protective",                  "sector": "insurance"},
+  {"slug": "aledade",           "name": "Aledade",                     "sector": "healthcare"}
 ]
