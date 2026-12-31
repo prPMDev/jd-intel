@@ -1,6 +1,6 @@
 {
   "name": "jd-intel-mcp",
-  "version": "0.13.0",
+  "version": "0.13.1",
   "mcpName": "io.github.prPMDev/jd-intel-mcp",
   "description": "MCP server for jd-intel. Your AI assistant fetches and reads full job descriptions across nine ATS platforms, no copy-paste.",
   "type": "module",
