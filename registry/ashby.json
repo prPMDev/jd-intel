@@ -181,5 +181,12 @@
   {"slug": "checkly",            "name": "Checkly",             "sector": "dev tools"},
   {"slug": "sanity",             "name": "Sanity",              "sector": "dev tools"},
   {"slug": "paddle",             "name": "Paddle",              "sector": "fintech / payments"},
-  {"slug": "moss",               "name": "Moss",                "sector": "fintech"}
+  {"slug": "moss",               "name": "Moss",                "sector": "fintech"},
+  {"slug": "partiful",           "name": "Partiful",            "sector": "social"},
+  {"slug": "asimov",             "name": "Asimov",              "sector": "biotech"},
+  {"slug": "periodic-labs",      "name": "Periodic Labs",       "sector": "materials"},
+  {"slug": "gamma",              "name": "Gamma",               "sector": "productivity"},
+  {"slug": "fizz",               "name": "Fizz",                "sector": "social"},
+  {"slug": "sesame",             "name": "Sesame",              "sector": "voice ai"},
+  {"slug": "function-health",    "name": "Function Health",     "sector": "consumer health"}
 ]

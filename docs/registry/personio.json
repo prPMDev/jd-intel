@@ -42,5 +42,12 @@
   {"slug": "demodesk-gmbh",                 "name": "Demodesk",                   "sector": "sales tech"},
   {"slug": "xempus",                        "name": "Xempus",                     "sector": "insurtech"},
   {"slug": "wscad",                         "name": "WSCAD",                      "sector": "industrial saas"},
-  {"slug": "lobster-data-gmbh",             "name": "Lobster",                    "sector": "enterprise software"}
+  {"slug": "lobster-data-gmbh",             "name": "Lobster",                    "sector": "enterprise software"},
+  {"slug": "cardmarket",                    "name": "Cardmarket",                 "sector": "marketplaces"},
+  {"slug": "medigo",                        "name": "Medigo",                     "sector": "healthcare"},
+  {"slug": "vivira",                        "name": "Vivira",                     "sector": "healthcare"},
+  {"slug": "bigpoint",                      "name": "Bigpoint",                   "sector": "gaming"},
+  {"slug": "betterdoc",                     "name": "BetterDoc",                  "sector": "healthcare"},
+  {"slug": "oatsome",                       "name": "Oatsome",                    "sector": "cpg / food & beverage"},
+  {"slug": "mayflower",                     "name": "Mayflower",                  "sector": "software services"}
 ]
