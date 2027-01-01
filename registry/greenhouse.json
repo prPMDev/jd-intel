@@ -276,5 +276,22 @@
   {"slug": "onetrust",                           "name": "OneTrust",                          "sector": "security"},
   {"slug": "bigid",                              "name": "BigID",                             "sector": "security"},
   {"slug": "solarisbank",                        "name": "Solaris",                           "sector": "fintech (banking)"},
-  {"slug": "purestorage",                        "name": "Everpure",                          "sector": "hardware / storage"}
+  {"slug": "purestorage",                        "name": "Everpure",                          "sector": "hardware / storage"},
+  {"slug": "valaratomics",                       "name": "Valar Atomics",                     "sector": "energy"},
+  {"slug": "amperesand",                         "name": "Amperesand",                        "sector": "energy / power grid"},
+  {"slug": "undercontrolroboticsinc",            "name": "Noble Machines",                    "sector": "industrial / engineering"},
+  {"slug": "atomicmachines",                     "name": "Atomic Machines",                   "sector": "industrial / engineering"},
+  {"slug": "machindustries",                     "name": "Mach Industries",                   "sector": "defense tech"},
+  {"slug": "yubico",                             "name": "Yubico",                            "sector": "security"},
+  {"slug": "tines",                              "name": "Tines",                             "sector": "security"},
+  {"slug": "bishopfox",                          "name": "Bishop Fox",                        "sector": "security"},
+  {"slug": "dremio",                             "name": "Dremio",                            "sector": "data"},
+  {"slug": "nebius",                             "name": "Nebius",                            "sector": "infrastructure"},
+  {"slug": "thunes",                             "name": "Thunes",                            "sector": "fintech / payments"},
+  {"slug": "bitgo",                              "name": "BitGo",                             "sector": "fintech / crypto"},
+  {"slug": "oklo",                               "name": "Oklo",                              "sector": "energy"},
+  {"slug": "lunarenergy",                        "name": "Lunar Energy",                      "sector": "energy tech"},
+  {"slug": "formlabs",                           "name": "Formlabs",                          "sector": "industrial / engineering"},
+  {"slug": "tulip",                              "name": "Tulip Interfaces",                  "sector": "industrial saas"},
+  {"slug": "chargepoint",                        "name": "ChargePoint",                       "sector": "e-mobility"}
 ]

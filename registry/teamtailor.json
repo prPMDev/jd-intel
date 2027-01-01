@@ -97,5 +97,9 @@
   {"slug": "mynt",                            "name": "Mynt",                       "sector": "fintech"},
   {"slug": "polypeptidesweden",               "name": "PolyPeptide",                "sector": "biotech"},
   {"slug": "securitas",                       "name": "Securitas",                  "sector": "security services"},
-  {"slug": "enfuceoy",                        "name": "Enfuce",                     "sector": "fintech / payments"}
+  {"slug": "enfuceoy",                        "name": "Enfuce",                     "sector": "fintech / payments"},
+  {"slug": "windowmaster",                    "name": "WindowMaster",               "sector": "industrial / engineering"},
+  {"slug": "smartestenergy",                  "name": "SmartestEnergy",             "sector": "energy"},
+  {"slug": "nidec",                           "name": "Nidec Conversion",           "sector": "industrial / engineering"},
+  {"slug": "helicontechnologies",             "name": "Helicon Technologies",       "sector": "energy tech"}
 ]

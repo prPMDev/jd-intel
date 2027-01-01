@@ -271,5 +271,15 @@
   {"slug": "proofpoint",                  "name": "Proofpoint",                             "sector": "security", "config": {"tenant": "proofpoint", "env": "wd5", "site": "ProofpointCareers"}},
   {"slug": "sailpoint",                   "name": "SailPoint",                              "sector": "security", "config": {"tenant": "sailpoint", "env": "wd1", "site": "SailPoint"}},
   {"slug": "rackspace",                   "name": "Rackspace Technology",                   "sector": "infrastructure", "config": {"tenant": "rackspace", "env": "wd1", "site": "External"}},
-  {"slug": "ssctech",                     "name": "SS&C Technologies",                      "sector": "financial services", "config": {"tenant": "ssctech", "env": "wd1", "site": "SSCTechnologies"}}
+  {"slug": "ssctech",                     "name": "SS&C Technologies",                      "sector": "financial services", "config": {"tenant": "ssctech", "env": "wd1", "site": "SSCTechnologies"}},
+  {"slug": "ercot",                       "name": "ERCOT",                                  "sector": "energy / power grid", "config": {"tenant": "ercot", "env": "wd1", "site": "ercot_careers"}},
+  {"slug": "oneok",                       "name": "ONEOK",                                  "sector": "energy", "config": {"tenant": "oneok", "env": "wd1", "site": "ONEOK"}},
+  {"slug": "ringcentral",                 "name": "RingCentral",                            "sector": "communications", "config": {"tenant": "ringcentral", "env": "wd1", "site": "RingCentral_Careers"}},
+  {"slug": "faithtechnologies",           "name": "Faith Technologies",                     "sector": "industrial / engineering", "config": {"tenant": "faithtechnologies", "env": "wd1", "site": "FTI_Manufacturing"}},
+  {"slug": "littelfuse",                  "name": "Littelfuse",                             "sector": "semiconductors", "config": {"tenant": "littelfuse", "env": "wd1", "site": "Littelfuse-Careers"}},
+  {"slug": "onto",                        "name": "Onto Innovation",                        "sector": "semiconductors", "config": {"tenant": "onto", "env": "wd1", "site": "ONTO_Careers"}},
+  {"slug": "sehinc",                      "name": "SEH",                                    "sector": "industrial / engineering", "config": {"tenant": "sehinc", "env": "wd12", "site": "seh"}},
+  {"slug": "texascapitalbank",            "name": "Texas Capital Bank",                     "sector": "banking", "config": {"tenant": "texascapitalbank", "env": "wd12", "site": "Careers"}},
+  {"slug": "polarsemi",                   "name": "Polar Semiconductor",                    "sector": "semiconductors", "config": {"tenant": "polarsemi", "env": "wd501", "site": "Polar"}},
+  {"slug": "lyten",                       "name": "Lyten",                                  "sector": "materials", "config": {"tenant": "lyten", "env": "wd503", "site": "Lyten_EU_Career_Site"}}
 ]

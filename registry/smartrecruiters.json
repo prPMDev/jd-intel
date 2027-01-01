@@ -75,5 +75,11 @@
   {"slug": "EurochangeLTD",                   "name": "eurochange",                           "sector": "financial services"},
   {"slug": "EnterpriseSolutionInc",           "name": "Enterprise Solution Inc",              "sector": "tech staffing"},
   {"slug": "ecovadis",                        "name": "EcoVadis",                             "sector": "sustainability"},
-  {"slug": "NetApp2",                         "name": "NetApp",                               "sector": "hardware / storage"}
+  {"slug": "NetApp2",                         "name": "NetApp",                               "sector": "hardware / storage"},
+  {"slug": "ScalableGmbH",                    "name": "Scalable Capital",                     "sector": "fintech"},
+  {"slug": "Tieto2",                          "name": "Tieto",                                "sector": "it services"},
+  {"slug": "Ramboll3",                        "name": "Ramboll",                              "sector": "industrial / engineering"},
+  {"slug": "CoffmanEngineersInc",             "name": "Coffman Engineers",                    "sector": "industrial / engineering"},
+  {"slug": "CRB",                             "name": "CRB",                                  "sector": "industrial / engineering"},
+  {"slug": "bccsoftware",                     "name": "BCC Software",                         "sector": "enterprise software"}
 ]
