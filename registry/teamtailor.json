@@ -97,5 +97,15 @@
   {"slug": "mynt",                            "name": "Mynt",                       "sector": "fintech"},
   {"slug": "polypeptidesweden",               "name": "PolyPeptide",                "sector": "biotech"},
   {"slug": "securitas",                       "name": "Securitas",                  "sector": "security services"},
-  {"slug": "enfuceoy",                        "name": "Enfuce",                     "sector": "fintech / payments"}
+  {"slug": "enfuceoy",                        "name": "Enfuce",                     "sector": "fintech / payments"},
+  {"slug": "onelab",                          "name": "OneLab",                     "sector": "healthcare"},
+  {"slug": "praktikertjanst",                 "name": "Praktikertjänst",            "sector": "healthcare"},
+  {"slug": "vaccinova",                       "name": "Vaccinova",                  "sector": "healthcare"},
+  {"slug": "kvarterskliniken",                "name": "Kvarterskliniken",           "sector": "healthcare"},
+  {"slug": "erstadiakoni",                    "name": "Ersta diakoni",              "sector": "healthcare"},
+  {"slug": "varnish-software",                "name": "Varnish Software",           "sector": "infrastructure"},
+  {"slug": "qutwo",                           "name": "QuTwo",                      "sector": "deep tech"},
+  {"slug": "truvio",                          "name": "Truvio",                     "sector": "it services"},
+  {"slug": "nofence",                         "name": "Nofence",                    "sector": "agritech saas"},
+  {"slug": "cubist",                          "name": "Cubist",                     "sector": "software services"}
 ]

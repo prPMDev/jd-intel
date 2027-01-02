@@ -276,5 +276,19 @@
   {"slug": "onetrust",                           "name": "OneTrust",                          "sector": "security"},
   {"slug": "bigid",                              "name": "BigID",                             "sector": "security"},
   {"slug": "solarisbank",                        "name": "Solaris",                           "sector": "fintech (banking)"},
-  {"slug": "purestorage",                        "name": "Everpure",                          "sector": "hardware / storage"}
+  {"slug": "purestorage",                        "name": "Everpure",                          "sector": "hardware / storage"},
+  {"slug": "formhealth",                         "name": "Form Health",                       "sector": "healthcare"},
+  {"slug": "lumimeds",                           "name": "LumiMeds",                          "sector": "healthcare"},
+  {"slug": "parsleyhealth",                      "name": "Parsley Health",                    "sector": "healthcare"},
+  {"slug": "sidecarhealth",                      "name": "Sidecar Health",                    "sector": "health insurance"},
+  {"slug": "mochihealth",                        "name": "Mochi Health",                      "sector": "healthcare"},
+  {"slug": "carrotfertility",                    "name": "Carrot",                            "sector": "healthcare"},
+  {"slug": "tesseratherapeutics",                "name": "Tessera Therapeutics",              "sector": "biotech"},
+  {"slug": "epicbio",                            "name": "Epicrispr Biotechnologies",         "sector": "biotech"},
+  {"slug": "ascidiantherapeutics",               "name": "Ascidian Therapeutics",             "sector": "biotech"},
+  {"slug": "fractylhealthinc",                   "name": "Fractyl Health",                    "sector": "biotech"},
+  {"slug": "horizonsurgicalsystems",             "name": "Horizon Surgical Systems",          "sector": "medical devices"},
+  {"slug": "noahmedical",                        "name": "Noah Medical",                      "sector": "medical devices"},
+  {"slug": "neuralink",                          "name": "Neuralink",                         "sector": "medical devices"},
+  {"slug": "neptunemedical",                     "name": "Neptune Medical",                   "sector": "medical devices"}
 ]
