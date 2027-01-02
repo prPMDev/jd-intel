@@ -181,5 +181,17 @@
   {"slug": "checkly",            "name": "Checkly",             "sector": "dev tools"},
   {"slug": "sanity",             "name": "Sanity",              "sector": "dev tools"},
   {"slug": "paddle",             "name": "Paddle",              "sector": "fintech / payments"},
-  {"slug": "moss",               "name": "Moss",                "sector": "fintech"}
+  {"slug": "moss",               "name": "Moss",                "sector": "fintech"},
+  {"slug": "counsel",            "name": "Counsel Health",      "sector": "healthcare ai"},
+  {"slug": "bayesianhealth",     "name": "Bayesian Health",     "sector": "healthcare ai"},
+  {"slug": "beparallel",         "name": "Parallel",            "sector": "healthcare ai"},
+  {"slug": "chaidiscovery",      "name": "Chai Discovery",      "sector": "biotech"},
+  {"slug": "LatchBio",           "name": "LatchBio",            "sector": "life sciences"},
+  {"slug": "radical-numerics",   "name": "Radical Numerics",    "sector": "biotech"},
+  {"slug": "proxima",            "name": "Proxima",             "sector": "biotech"},
+  {"slug": "axiombio",           "name": "Axiom Bio",           "sector": "biotech"},
+  {"slug": "ashby",              "name": "Ashby",               "sector": "recruiting tech"},
+  {"slug": "datasnipper",        "name": "DataSnipper",         "sector": "fintech"},
+  {"slug": "cradlebio",          "name": "Cradle",              "sector": "biotech"},
+  {"slug": "aerovect",           "name": "AeroVect",            "sector": "autonomous vehicles"}
 ]

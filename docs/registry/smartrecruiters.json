@@ -75,5 +75,7 @@
   {"slug": "EurochangeLTD",                   "name": "eurochange",                           "sector": "financial services"},
   {"slug": "EnterpriseSolutionInc",           "name": "Enterprise Solution Inc",              "sector": "tech staffing"},
   {"slug": "ecovadis",                        "name": "EcoVadis",                             "sector": "sustainability"},
-  {"slug": "NetApp2",                         "name": "NetApp",                               "sector": "hardware / storage"}
+  {"slug": "NetApp2",                         "name": "NetApp",                               "sector": "hardware / storage"},
+  {"slug": "Intuitive",                       "name": "Intuitive Surgical",                   "sector": "medical devices"},
+  {"slug": "KittitasValleyHealthcare",        "name": "Kittitas Valley Healthcare",           "sector": "healthcare"}
 ]

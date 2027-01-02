@@ -98,5 +98,22 @@
   {"slug": "carbonequity",                        "name": "Carbon Equity",                          "sector": "climate tech / fintech"},
   {"slug": "northwave",                           "name": "Northwave",                              "sector": "security"},
   {"slug": "luscii",                              "name": "Luscii",                                 "sector": "healthcare"},
-  {"slug": "tether",                              "name": "Tether",                                 "sector": "fintech / crypto"}
+  {"slug": "tether",                              "name": "Tether",                                 "sector": "fintech / crypto"},
+  {"slug": "deephealth",                          "name": "DeepHealth",                             "sector": "healthcare ai"},
+  {"slug": "nucsai",                              "name": "Nucs AI",                                "sector": "healthcare ai"},
+  {"slug": "mcdglobalhealth",                     "name": "MCD Global Health",                      "sector": "healthcare"},
+  {"slug": "gemcorehealth",                       "name": "Edwards Health Care Services",           "sector": "healthcare distribution"},
+  {"slug": "qps",                                 "name": "QPS",                                    "sector": "pharma services"},
+  {"slug": "biovian",                             "name": "3PBIOVIAN",                              "sector": "pharma services"},
+  {"slug": "opennl",                              "name": "OPEN.nl Software Group",                 "sector": "enterprise software"},
+  {"slug": "werkenbijadesso",                     "name": "adesso Netherlands",                     "sector": "it services"},
+  {"slug": "conflux",                             "name": "Conflux",                                "sector": "it services"},
+  {"slug": "conclusion",                          "name": "Conclusion",                             "sector": "it services"},
+  {"slug": "digiboox",                            "name": "DigiBoox",                               "sector": "fintech"},
+  {"slug": "viro",                                "name": "VIRO",                                   "sector": "industrial / engineering"},
+  {"slug": "ingestro",                            "name": "Ingestro",                               "sector": "data"},
+  {"slug": "heilindelectronicseurope",            "name": "Heilind Electronics Europe",             "sector": "electronics distribution"},
+  {"slug": "onemobility",                         "name": "One Mobility Group",                     "sector": "automotive"},
+  {"slug": "monizze",                             "name": "Monizze",                                "sector": "fintech"},
+  {"slug": "gigastorage",                         "name": "GIGA Storage",                           "sector": "energy"}
 ]

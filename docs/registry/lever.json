@@ -87,5 +87,9 @@
   {"slug": "optionmetrics",     "name": "OptionMetrics",               "sector": "financial data"},
   {"slug": "verygoodsecurity",  "name": "Very Good Security",          "sector": "security"},
   {"slug": "allegiantair",      "name": "Allegiant",                   "sector": "airline"},
-  {"slug": "nium",              "name": "Nium",                        "sector": "fintech / payments"}
+  {"slug": "nium",              "name": "Nium",                        "sector": "fintech / payments"},
+  {"slug": "capstan-medical",   "name": "Capstan Medical",             "sector": "medical devices"},
+  {"slug": "orcabiosystems",    "name": "Orca Bio",                    "sector": "biotech"},
+  {"slug": "cullinanoncology",  "name": "Cullinan Therapeutics",       "sector": "biotech"},
+  {"slug": "grailbio",          "name": "GRAIL",                       "sector": "biotech"}
 ]
